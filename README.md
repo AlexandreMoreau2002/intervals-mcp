@@ -1,5 +1,15 @@
 # intervals-mcp
 
+> [!IMPORTANT]
+> **Projet clôturé dans ce dépôt.** Le développement se poursuit dans [coach/mcp/](https://github.com/AlexandreMoreau2002/coach/tree/main/mcp).
+
+À l’origine, ce serveur MCP permettait à Claude de lire les activités et les données de récupération sur intervals.icu. Il a évolué pour donner aussi accès au carnet d’entraînement Obsidian et aux consignes du coach. Le serveur et les skills sont désormais maintenus et déployés ensemble depuis [coach](https://github.com/AlexandreMoreau2002/coach).
+
+Pour installer, configurer ou mettre à jour le connecteur, consulte la [documentation actuelle du serveur](https://github.com/AlexandreMoreau2002/coach/blob/main/mcp/README.md).
+
+<details>
+<summary>Documentation historique d’intervals-mcp</summary>
+
 Petit serveur MCP qui donne à Claude un accès en lecture à mon compte
 [intervals.icu](https://intervals.icu), lui-même synchronisé avec Garmin Connect.
 
@@ -60,3 +70,5 @@ Exemples de questions :
 - Redéployer : `scripts/deploy-prod.sh`, avec `INTERVALS_MCP_COMPOSE_ID=…` dans un fichier `.env.deploy` à la racine (ignoré par Git).
 - URL : `https://<domaine>/mcp/<secret>`.
 - Santé : toute autre URL que `/mcp/<secret>` renvoie 404.
+
+</details>
